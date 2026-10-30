@@ -12,7 +12,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function waUrl(v) {
   const lines = [
-    "Hi Ben, I'd like to book a free 30-minute call. (via 3nm.io)",
+    "Hi Ben, I'd like to book a free 30-minute call. (via rightclickai.co)",
     'Name: ' + v.name,
     'Email: ' + v.email,
     'The one thing eating my week: ' + (v.note || '-'),

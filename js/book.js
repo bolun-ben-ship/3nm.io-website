@@ -16,7 +16,7 @@ const HASH_WAIT_MS = 4000;
 // the prefilled WhatsApp message; the first line is how Ben knows it came from the site
 function waUrl(v) {
   const lines = [
-    "Hi Ben, I'd like to book a free 30-minute call. (via 3nm.io)",
+    "Hi Ben, I'd like to book a free 30-minute call. (via rightclickai.co)",
     'Name: ' + v.name,
     'Email: ' + v.email,
     'The one thing eating my week: ' + (v.note || '—'),

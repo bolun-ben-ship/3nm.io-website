@@ -4,19 +4,19 @@
 
 ## Key pages
 
-- [Home](https://www.3nm.io/): Stop being the bottleneck. Your numbers on one screen, checked against your own books.
-- [How it works](https://www.3nm.io/how-it-works): Your people and your agents. One team. The six layers that let AI agents work beside your staff.
-- [Case studies](https://www.3nm.io/case-studies): Built to fit, owned outright.
-- [Blog](https://www.3nm.io/blog): Articles by Bolun (Ben) Liu.
-- [FAQ](https://www.3nm.io/faq): What an agentic workspace is, who it's for, the four-week first build, price, the guarantee and your data.
+- [Home](https://www.rightclickai.co/): Stop being the bottleneck. Your numbers on one screen, checked against your own books.
+- [How it works](https://www.rightclickai.co/how-it-works): Your people and your agents. One team. The six layers that let AI agents work beside your staff.
+- [Case studies](https://www.rightclickai.co/case-studies): Built to fit, owned outright.
+- [Blog](https://www.rightclickai.co/blog): Articles by Bolun (Ben) Liu.
+- [FAQ](https://www.rightclickai.co/faq): What an agentic workspace is, who it's for, the four-week first build, price, the guarantee and your data.
 
 ## Blog
 
-- [Why Most AI Automation Projects Fail Before the First Line of Code](https://www.3nm.io/why-ai-automation-projects-fail): Most AI automation projects fail before a single line of code is written.
-- [The Real Cost of Running a 25-Person Service Business on Manual Workflows](https://www.3nm.io/cost-of-manual-workflows): 3–4 hours of skilled time lost to manual work every day.
-- [Stage 1 Before Stage 2: Why Operational Visibility Has to Come First](https://www.3nm.io/operational-visibility-first): Automation built on top of fragmented, invisible operations fails in ways that are hard to diagnose and expensive to fix.
-- [The Self-Improving System: Knowledge That Compounds Overnight](https://www.3nm.io/self-improving-system): A knowledge system that reads across everything your firm knows and gets smarter every night on its own.
-- [What Is an AI Operating System? How SMEs Are Replacing Entire SaaS Stacks](https://www.3nm.io/what-is-an-ai-operating-system): An AI operating system is a custom-built platform that centralises all business data and automates high-leverage workflows — replacing disconnected SaaS tools for a fraction of the cost.
+- [Why Most AI Automation Projects Fail Before the First Line of Code](https://www.rightclickai.co/why-ai-automation-projects-fail): Most AI automation projects fail before a single line of code is written.
+- [The Real Cost of Running a 25-Person Service Business on Manual Workflows](https://www.rightclickai.co/cost-of-manual-workflows): 3–4 hours of skilled time lost to manual work every day.
+- [Stage 1 Before Stage 2: Why Operational Visibility Has to Come First](https://www.rightclickai.co/operational-visibility-first): Automation built on top of fragmented, invisible operations fails in ways that are hard to diagnose and expensive to fix.
+- [The Self-Improving System: Knowledge That Compounds Overnight](https://www.rightclickai.co/self-improving-system): A knowledge system that reads across everything your firm knows and gets smarter every night on its own.
+- [What Is an AI Operating System? How SMEs Are Replacing Entire SaaS Stacks](https://www.rightclickai.co/what-is-an-ai-operating-system): An AI operating system is a custom-built platform that centralises all business data and automates high-leverage workflows — replacing disconnected SaaS tools for a fraction of the cost.
 
 ## What it is
 
@@ -71,5 +71,5 @@ Bolun (Ben) Liu · Founder, RightClick:AI · Singapore
 ## Contact
 
 WhatsApp: +65 9128 8687 (https://wa.me/6591288687)
-Email: ben@3nm.io
-Book a 30-minute call. It's free: https://www.3nm.io/#book
+Email: ben@rightclickai.co
+Book a 30-minute call. It's free: https://www.rightclickai.co/#book
