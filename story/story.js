@@ -1,4 +1,4 @@
-// The scroll story: one 3D scene driven by the reader's scroll, drag and hold. Approved sample, round 5 (2026-12-09).
+// The scroll story: one 3D scene driven by the reader's scroll and drag. Scroll writes the signature. Approved sample, round 5 (2026-12-09).
 import * as THREE from '../vendor/three/three.module.min.js';
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -310,6 +310,7 @@ function cam(p){
   const asp = VW/VH, w = VW, h = VH;
   const k = ss(.1,.26,p)*(1-ss(.81,.89,p)), k2 = ss(.22,.29,p)*(1-ss(.81,.89,p));
   if (asp<1) vP.multiplyScalar(1+(1/asp-1)*.8*k2);                       // narrow screens stand back
+  if (asp<1.25) vP.multiplyScalar(1+(1.25/asp-1)*ss(.81,.89,p));          // narrow screens: the whole signature stays in view
   const kd = ss(.34,.38,p)*(1-ss(.81,.89,p)), r = vP.length();
   if (r>.001 && k2>0){                                                    // slow sway, plus the reader's own drag
     const el = Math.max(-1.35,Math.min(1.35, Math.asin(vP.y/r) + drag.pitch*kd));
@@ -326,16 +327,10 @@ function size(){ VW = stage.clientWidth; VH = stage.clientHeight; renderer.setSi
 addEventListener('resize',size); size();
 const chapters = [...document.querySelectorAll('.ch')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out}));
 const hint = document.getElementById('hint'), signEl = document.getElementById('sign');
-let target=0, p=0, hold=0, holding=false, done=false, doneT=0;
+let target=0, p=0, hold=0, done=false, doneT=0, signedOnce=false;
 let past = false;
 const readScroll = ()=>{ const max=track.offsetHeight-innerHeight; target = max>0 ? Math.min(1,Math.max(0,scrollY/max)) : 0; past = scrollY > track.offsetHeight; };
 addEventListener('scroll',readScroll,{passive:true}); readScroll();
-const btn = document.getElementById('hold'), fill = document.getElementById('fill');
-const down = e=>{ if(done) return; holding=true; e.preventDefault(); }, up = ()=>{ holding=false; };
-btn.addEventListener('pointerdown',e=>{ btn.setPointerCapture(e.pointerId); down(e); });
-btn.addEventListener('pointerup',up); btn.addEventListener('pointercancel',up);
-btn.addEventListener('keydown',e=>{ if(e.key===' '||e.key==='Enter') down(e); });
-btn.addEventListener('keyup',up); btn.addEventListener('contextmenu',e=>e.preventDefault());
 
 const drag = {yaw:0,pitch:0,vx:0,on:false,x:0,y:0,used:false}, canDrag = ()=>p>.34 && p<.86;
 addEventListener('pointerdown',e=>{ if(!canDrag() || e.target.closest('a,button')) return; drag.on=true; drag.x=e.clientX; drag.y=e.clientY; drag.vx=0; });
@@ -352,11 +347,12 @@ function frame(now){
   if (past || !root.classList.contains('story')){ bar(); requestAnimationFrame(frame); return; }      // the scene is off screen: draw nothing
   if (!reduce) time += dt;
   p += (target-p)*(reduce?1:Math.min(1,dt*5));
-  if (!done){
-    hold += holding ? dt/2.4 : -dt/1.2; hold = Math.min(1,Math.max(0,hold));
-    fill.style.transform = 'scaleX('+hold+')';
-    if (hold>=1){ done = true; signEl.classList.add('signed'); (window.dataLayer=window.dataLayer||[]).push({event:'sign_hold_complete',page_path:location.pathname}); }
-  } else doneT = Math.min(1,doneT+dt/0.9);
+  // the reader's scroll writes the signature, and scrolling back unwrites it
+  hold = (p-.905)/.07; hold = Math.min(1,Math.max(0,hold));
+  const nowDone = hold>=1;
+  if (nowDone!==done){ done = nowDone; signEl.classList.toggle('signed',done);
+    if (done && !signedOnce){ signedOnce = true; (window.dataLayer=window.dataLayer||[]).push({event:'sign_complete',page_path:location.pathname}); } }
+  doneT = Math.min(1,Math.max(0,doneT+(done?dt/0.9:-dt/0.5)));
 
   const order = ss(.07,.25,p), ring = ss(.27,.40,p);
   U.uTime.value = time;
