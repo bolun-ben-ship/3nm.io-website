@@ -9,7 +9,7 @@
     { "source": "/case-study-compliance-workflow", "destination": "/case-studies#compliance-workflow", "permanent": true },
     { "source": "/case-study-family-office", "destination": "/case-studies#family-office", "permanent": true },
     { "source": "/case-study-3pl-logistics", "destination": "/case-studies#3pl-logistics", "permanent": true },
-    { "source": "/case-study-executive-recruitment", "destination": "/case-studies#executive-recruitment", "permanent": true },
+    { "source": "/case-study-executive-recruitment", "destination": "/case-studies#calibre", "permanent": true },
     { "source": "/compliance-workflow-case-study", "destination": "/case-studies#compliance-workflow", "permanent": true },
     { "source": "/about", "destination": "/", "permanent": false }
   ],

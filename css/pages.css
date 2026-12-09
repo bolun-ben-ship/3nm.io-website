@@ -1040,3 +1040,25 @@ html.rm .blog-row:hover .blog-row__go, html.rm .post-rel__link:hover .post-rel__
   .post-toc a, .post-rel__go, .post-rel__t, .blog-row__go, .blog-row__link, .post-body a, .post-author__link { transition: none; }
   .blog-row:hover .blog-row__go, .post-rel__link:hover .post-rel__go, .post-toc a:hover { transform: none; }
 }
+
+/* ── Case studies, 2026-12-09: real screens, client logos, workshop photos ── */
+.cs-card__media--screen img { object-position: top left; }
+.cs-photo--screen img { aspect-ratio: auto; object-fit: contain; background: #fff; }
+.cs-photo--inline { margin: 0; }
+.cs-logo { margin: 0 0 20px; }
+.cs-logo img, .cs-logos img {
+  display: block;
+  width: auto;
+  height: 44px;
+  padding: 8px 12px;
+  border-radius: var(--rc-r-sm);
+  background: #fff;                         /* client marks keep their own colours, on a white plate */
+  object-fit: contain;
+}
+.cs-logos { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; padding: 0; list-style: none; }
+.cs-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.cs-gallery figure { margin: 0; }
+.cs-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--rc-r-card); }
+.cs-gallery figcaption { margin-top: 8px; font: 400 13px/1.5 var(--f-mono); color: var(--rc-ink-3); }
+@media (max-width: 640px) { .cs-gallery { grid-template-columns: 1fr; } }
+.cs-logo--bare img { height: 32px; padding: 0; border-radius: 0; background: none; }   /* a pale mark made for a dark ground */
