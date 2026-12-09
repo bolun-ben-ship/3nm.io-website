@@ -120,7 +120,7 @@ function init() {
     const a = e.target && e.target.closest ? e.target.closest('a[href="#book"]') : null;
     if (!a || !book) return;
     e.preventDefault();
-    (window.dataLayer = window.dataLayer || []).push({ event: 'cta_click', cta: a.getAttribute('data-cta') || 'link', page_path: location.pathname });
+    // cta_click now comes from the site-wide click snippet in index.html; pushing it here too would count each click twice
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     for (const r of book.querySelectorAll('.reveal')) r.classList.add('is-in');
     book.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
