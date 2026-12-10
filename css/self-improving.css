@@ -153,8 +153,6 @@
 .si-label {
   margin: 0 0 10px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--rc-ink-3);
 }
 .si-link {
@@ -473,8 +471,6 @@ html.rm .si-g-hub { animation: none; opacity: 1; }
 .si-toc__h {
   margin: 0 0 8px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--eyebrow);
 }
 .si-toc ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rc-line-hair); }

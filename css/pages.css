@@ -362,8 +362,6 @@ strong { font-weight: 600; color: var(--rc-ink-1); }
 .cs-glance__h {
   margin: 0 0 8px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--eyebrow);
 }
 .cs-glance dl { margin: 0; }
@@ -402,8 +400,6 @@ strong { font-weight: 600; color: var(--rc-ink-1); }
 .faq-toc__h, .faq-still__h {
   margin: 0 0 8px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--eyebrow);
 }
 .faq-toc ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rc-line-hair); }
@@ -657,8 +653,6 @@ html.no-js .cs-hero, html.no-guides .cs-hero { grid-template-columns: minmax(0, 
 .post-toc__h {
   margin: 0 0 10px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--eyebrow);
 }
 .post-toc ol { list-style: none; margin: 0; padding: 0; counter-reset: post-toc; border-top: 1px solid var(--rc-line-hair); }
@@ -863,8 +857,6 @@ html.no-js .cs-hero, html.no-guides .cs-hero { grid-template-columns: minmax(0, 
 .post-rel__h {
   margin: 0 0 10px;
   font: 500 var(--rc-fs-eyebrow)/1.4 var(--f-mono);
-  letter-spacing: var(--rc-track-eyebrow);
-  text-transform: uppercase;
   color: var(--eyebrow);
 }
 .post-rel ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rc-line-hair); }
