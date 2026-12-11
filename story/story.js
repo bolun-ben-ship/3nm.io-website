@@ -288,8 +288,8 @@ lab('Knowledge wiki','big',new THREE.Vector3(0,3.6,0),[.37,.41],[.655,.69]);
 lab('Your company AI plan','big',new THREE.Vector3(0,15.6,0),[.52,.55],[.565,.585]);
 lab('Your own server','big',new THREE.Vector3(0,15.4,0),[.62,.64],[.68,.70]);
 [['<img src="story/logos/calibre.png" alt="Calibr:e">',1,2.2],['<img src="story/logos/goshen-consultancy.png" alt="Goshen Consultancy">',2,-1.0],
- ['<img src="story/logos/mindchamps.png" alt="MindChamps">',3,1.6],['<img src="story/logos/tip.png" alt="The Immigration People">',4,-2.2],
- ['<b>JITTA</b>',5,.8]].forEach(([h,f,a])=>lab(h,'logo',ringP(f,f*2.4+a,4.8+f*1.5),[.715,.74],[.79,.815]));
+ ['<img src="story/logos/elevate-digital.png" class="tall" alt="Elevate Digital">',4,-2.2],
+ ['<img src="story/logos/one-stop-delivery.png" class="tall" alt="One Stop Delivery">',5,-2.5],['<b>JITTA</b>',5,.8]].forEach(([h,f,a])=>lab(h,'logo',ringP(f,f*2.4+a,4.8+f*1.5),[.715,.74],[.79,.815]));
 
 /* ---------- camera path ---------- */
 const A0 = fnPos[2];

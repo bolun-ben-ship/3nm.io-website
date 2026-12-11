@@ -44,6 +44,8 @@ body{color:var(--ink);font:17px/1.5 var(--body);background:#fff}
 .lab.big{font-size:15px;background:var(--ink);color:#fff}
 .lab.logo{padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:#fff}
 .lab.logo img{display:block;height:34px;width:auto}
+.lab.logo img.tall{height:56px}
+@media(max-width:700px){.lab.logo img.tall{height:40px}}
 .lab.logo b{font:600 17px/34px var(--head);letter-spacing:.06em}
 .hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:5;font-size:14px;color:var(--mute);transition:opacity .3s ease-out}
 .draghint{position:absolute;right:6vw;top:14vh;z-index:5;opacity:0;pointer-events:none;transition:opacity .3s ease-out;
