@@ -289,7 +289,7 @@ lab('Your company AI plan','big',new THREE.Vector3(0,15.6,0),[.52,.55],[.565,.58
 lab('Your own server','big',new THREE.Vector3(0,15.4,0),[.62,.64],[.68,.70]);
 [['<img src="story/logos/calibre.png" alt="Calibr:e">',1,2.2],['<img src="story/logos/goshen-consultancy.png" alt="Goshen Consultancy">',2,-1.0],
  ['<img src="story/logos/elevate-digital.png" class="tall" alt="Elevate Digital">',4,-2.2],
- ['<img src="story/logos/one-stop-delivery.png" class="tall" alt="One Stop Delivery">',5,-2.5],['<b>JITTA</b>',5,.8]].forEach(([h,f,a])=>lab(h,'logo',ringP(f,f*2.4+a,4.8+f*1.5),[.715,.74],[.79,.815]));
+ ['<img src="story/logos/one-stop-delivery.png" class="tall" alt="One Stop Delivery">',5,-1.6],['<b>JITTA</b>',5,.8]].forEach(([h,f,a])=>lab(h,'logo',ringP(f,f*2.4+a,4.8+f*1.5),[.715,.74],[.79,.815]));
 
 /* ---------- camera path ---------- */
 const A0 = fnPos[2];
@@ -309,7 +309,7 @@ function cam(p){
   vT.set(A[2][0]+(B[2][0]-A[2][0])*t, A[2][1]+(B[2][1]-A[2][1])*t, A[2][2]+(B[2][2]-A[2][2])*t);
   const asp = VW/VH, w = VW, h = VH;
   const k = ss(.1,.26,p)*(1-ss(.81,.89,p)), k2 = ss(.22,.29,p)*(1-ss(.81,.89,p));
-  if (asp<1) vP.multiplyScalar(1+(1/asp-1)*.8*k2);                       // narrow screens stand back
+  if (asp<1) vP.multiplyScalar(1+(1/asp-1)*.95*k2);                      // narrow screens stand back
   if (asp<1.25) vP.multiplyScalar(1+(1.25/asp-1)*ss(.81,.89,p));          // narrow screens: the whole signature stays in view
   const kd = ss(.34,.38,p)*(1-ss(.81,.89,p)), r = vP.length();
   if (r>.001 && k2>0){                                                    // slow sway, plus the reader's own drag
@@ -318,12 +318,13 @@ function cam(p){
     vP.set(r*Math.cos(el)*Math.sin(az), r*Math.sin(el), r*Math.cos(el)*Math.cos(az));
   }
   camera.position.copy(vP); camera.lookAt(vT);
-  if (asp<1) camera.setViewOffset(w,h,0,h*.15*k2,w,h); else camera.setViewOffset(w,h,-w*.13*k,0,w,h);   // scene sits beside or above the text
+  if (asp<1) camera.setViewOffset(w,h,0,(h*.15-navH*.5)*k2,w,h); else camera.setViewOffset(w,h,-w*.13*k,0,w,h);   // scene sits beside or above the text
 }
 
 /* ---------- scroll, hold, loop ---------- */
 let VW = innerWidth, VH = innerHeight;
-function size(){ VW = stage.clientWidth; VH = stage.clientHeight; renderer.setSize(VW,VH,false); camera.aspect=VW/VH; camera.updateProjectionMatrix(); U.uH.value=VH; }
+let navH = 0;                                                            // the fixed top bar covers the top of the scene on phones
+function size(){ navH = document.querySelector('.nav')?.offsetHeight || 0; VW = stage.clientWidth; VH = stage.clientHeight; renderer.setSize(VW,VH,false); camera.aspect=VW/VH; camera.updateProjectionMatrix(); U.uH.value=VH; }
 addEventListener('resize',size); size();
 const chapters = [...document.querySelectorAll('.ch')].map(el=>({el,a:+el.dataset.in,b:+el.dataset.out}));
 const hint = document.getElementById('hint'), signEl = document.getElementById('sign');
