@@ -12,6 +12,12 @@
 
 ## Blog
 
+- [PSG and EDG have closed. Should you wait for an EDGE grant?](https://www.rightclickai.co/edge-grant-or-start-now): PSG and EDG closed on 29 September 2026 and EDGE replaced them. See what it pays, how long it takes and when waiting costs you more than it saves.
+- [Key man risk: what if your best person quits?](https://www.rightclickai.co/key-man-risk): Key man risk is how badly your business is hurt when one person leaves. See how to find the gaps with one week of leave, and what to write first.
+- [How to delegate tasks when everything goes through you](https://www.rightclickai.co/how-to-delegate-tasks): Delegated work comes back when the rule stays in your head. Log your team's questions for a week, then turn the repeated ones into written rules.
+- [How to write an SOP your team will actually use](https://www.rightclickai.co/how-to-write-an-sop): Write a one-page SOP for one job: trigger, owner, steps, exceptions, final check and sign-off. Includes a filled-in example and a simple test.
+- [Is ChatGPT safe for your company’s data?](https://www.rightclickai.co/is-chatgpt-safe-for-business): Is ChatGPT safe for company data? It depends on the account. See which plans train on your chats, what Singapore expects and a one-page policy.
+- [AI agent vs chatbot: which does your business need?](https://www.rightclickai.co/ai-agent-vs-chatbot): A chatbot answers a question. An AI agent works through several steps and uses your tools. See which one fits, with 2 examples from Singapore.
 - [Why Most AI Automation Projects Fail Before the First Line of Code](https://www.rightclickai.co/why-ai-automation-projects-fail): Most AI automation projects fail before a single line of code is written.
 - [The Real Cost of Running a 25-Person Service Business on Manual Workflows](https://www.rightclickai.co/cost-of-manual-workflows): 3–4 hours of skilled time lost to manual work every day.
 - [Stage 1 Before Stage 2: Why Operational Visibility Has to Come First](https://www.rightclickai.co/operational-visibility-first): Automation built on top of fragmented, invisible operations fails in ways that are hard to diagnose and expensive to fix.
@@ -52,7 +58,7 @@ You own all of it:
 - **Who changes things** — You, after handover. You never need me to use it.
 - **Getting it out** — Everything exports as files. No format only I can open.
 
-No PSG or EDG paperwork. Grant approval takes four to six months; the build takes about four weeks.
+You don't need a grant to start. PSG and EDG closed on 29 September 2026 and EDGE replaced them. The build takes about four weeks.
 
 ## Proof
 
