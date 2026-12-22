@@ -5,7 +5,6 @@
 ## Key pages
 
 - [Home](https://www.rightclickai.co/): Stop being the bottleneck. Your numbers on one screen, checked against your own books.
-- [How it works](https://www.rightclickai.co/how-it-works): Your people and your agents. One team. The six layers that let AI agents work beside your staff.
 - [Case studies](https://www.rightclickai.co/case-studies): Named client builds (Calibr:e, Goshen, One Stop Delivery, JITTA), team workshops, and partner projects (TruthForge AI, an AI video channel).
 - [Blog](https://www.rightclickai.co/blog): Articles by Bolun (Ben) Liu.
 - [FAQ](https://www.rightclickai.co/faq): What an agentic workspace is, who it's for, the four-week first build, price, the guarantee and your data.
@@ -33,30 +32,6 @@ Every number in an owner-run business usually goes through the owner: sales in t
 - **What comes after**: Once your numbers are connected and checked, I can build a custom app on top of them. Automations only work once the workflow underneath is connected, so that part always comes first.
 
 Four steps, about four weeks: a 30-minute call → one scoping call (I write down what "done" means in one sentence, then I quote) → your numbers, cleaned and checked, on your own accounts → your screen goes live, with recorded walkthroughs for your team.
-
-## How it works: the six layers
-
-Agentic workspaces. I build the six layers that let AI agents work beside your staff — on your data, on your say-so. Your people set the rules, the agents do the legwork, and every hand-off is on the record.
-
-- **01 Context** — You and your team write down who you are, what you sell and why, who owns what, and how you sound. The agents read it before they touch anything.
-- **02 Operational data** — Shared notes, not a guess. People add to it, agents keep it tidy, and everyone looks it up before they act.
-- **03 AI agents** — One team, two kinds of member: every agent has one job and a person it answers to. A director agent keeps them in step.
-- **04 The workspace** — One shared workspace — a folder for every client and job — where people and agents pick up each other's work, and every change is kept.
-- **05 Ledger** — Who did what, and when: the agent that drafted it, the person who checked it. You can read it, question it and undo it.
-- **06 Admin panel** — One view of how the week is going, and the few decisions only you should make. Nothing goes out in your name that you did not allow.
-
-I start with the foundation — your context and data — built on your real records in about four weeks. The agents, the workspace, the ledger and your panel follow. You own all of it.
-
-About four weeks from scoping call to a working agentic workspace. Call → Scoping call (scope + quote, you approve) → Build (on your accounts, your real data) → Handover (recordings + SOPs) → Monthly (optional, cancel anytime).
-
-I build until what's in the scope works. Not a refund. The result. If what's in the signed scope isn't working on the day I said it would be, I keep building until it does, at no extra cost. Anything outside the scope is a new scope.
-
-You own all of it:
-
-- **Where your data lives** — In your own workspaces, drives and databases, named tool by tool in the scope.
-- **Whose accounts and keys** — Yours. I get scoped access to build and hand it back at handover.
-- **Who changes things** — You, after handover. You never need me to use it.
-- **Getting it out** — Everything exports as files. No format only I can open.
 
 You don't need a grant to start. PSG and EDG closed on 29 September 2026 and EDGE replaced them. The build takes about four weeks.
 
