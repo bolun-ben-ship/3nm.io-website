@@ -69,10 +69,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Instrument+Sans:wght@500;600&display=swap">
-<link rel="stylesheet" href="story/story.css?v=20261212">
+<link rel="stylesheet" href="story/story.css?v=20261223c">
 <link rel="modulepreload" href="vendor/three/three.module.min.js">
 <noscript><style>#book-form{display:none}</style></noscript>
-<script type="module" src="story/story.js?v=20261212"></script>
+<script type="module" src="story/story.js?v=20261223c"></script>
 <script type="module" src="home/book.js"></script>
 </head>
 <body data-theme="light" id="top">
@@ -87,13 +87,14 @@
 <div class="track" id="track" data-section="story">
 <div class="stage" id="stage">
 <div class="haze"></div>
+<div class="haze haze--b" id="hazeB"></div>
 <canvas id="c" aria-hidden="true"></canvas>
 <section class="ch first" data-in="-0.05" data-out="0.085">
-  <h1>Everything in the business lives in your head.</h1>
+  <h1>Everything in the business lives <span class="c-key">in your head.</span></h1>
   <p class="what">We hand the repeated work to AI agents, inside your business.</p>
 </section>
-<section class="ch bl" data-in="0.12" data-out="0.265">
-  <h2>We come in and learn how your work runs.</h2>
+<section class="ch bl" data-in="0.13" data-out="0.265">
+  <h2>We come in and learn <span class="c-key">how your work runs.</span></h2>
   <p>We sit with your team as forward-deployed engineers and watch how each job gets done.</p>
 </section>
 <section class="ch bl" data-in="0.33" data-out="0.47">
@@ -102,21 +103,21 @@
   <ul class="key"><li>Agent work</li><li class="me">Your people</li><li class="wk">The knowledge wiki</li></ul>
 </section>
 <section class="ch bl" data-in="0.50" data-out="0.565">
-  <h2>Most firms run this on their own company AI accounts.</h2>
+  <h2>Most firms run this on their own <span class="c-key">company AI accounts.</span></h2>
   <p>It comes with rules on who sees what and a log of every approval.</p>
 </section>
 <section class="ch bl" data-in="0.585" data-out="0.69">
-  <h2>When the data is sensitive, nothing leaves your building.</h2>
+  <h2>When the data is sensitive, nothing <span class="c-key">leaves your building.</span></h2>
   <p>For law firms and listed companies, it runs on your own server.</p>
 </section>
 <section class="ch bl" data-in="0.705" data-out="0.80">
-  <h2>We have built this inside real firms.</h2>
+  <h2>We have built this <span class="c-key">inside real firms.</span></h2>
   <p>For one care consultancy, 745 observation sessions across 9 care homes became client reports.</p>
   <a class="more" href="case-studies" data-cta="story_case_studies">See the case studies</a>
 </section>
 <section class="ch mid low" id="sign" data-in="0.89" data-out="1.2">
   <div class="pre">
-    <h2>What is left is yours to sign.</h2>
+    <h2>What is left is <span class="c-key">yours to sign.</span></h2>
     <p>It does the work, you check it, and you correct it in plain words.</p>
   </div>
   <div class="done" aria-live="polite">
@@ -124,35 +125,39 @@
     <a class="cta" href="#book" data-cta="signed_call">Book a 30-minute call</a>
   </div>
 </section>
-<div class="hint" id="hint">Scroll</div>
+<div class="hint" id="hint">Scroll<i aria-hidden="true"></i></div>
 <div id="labs" aria-hidden="true"></div>
 </div>
 </div>
 
 <div class="after">
+<div class="atmo" aria-hidden="true"><i></i><i></i><i></i></div>
 <section class="offer" data-section="offer" aria-labelledby="offer-h">
   <div class="wrap">
-    <h2 id="offer-h">We put AI to work inside Singapore service firms.</h2>
-    <p class="lead">For owner-run businesses with 5 to 25 staff.</p>
+    <h2 id="offer-h" data-rise>We put AI to work inside <span class="c-key">Singapore service firms.</span></h2>
+    <p class="lead" data-rise style="--i:1">For owner-run businesses with 5 to 25 staff.</p>
     <ul class="three">
-      <li><h3>Consult</h3><p>We tell you what AI should take first.</p></li>
-      <li><h3>Build</h3><p>We build the system, and you own the code and the data.</p></li>
-      <li><h3>Teach</h3><p>Workshops for your team, in English or Mandarin.</p></li>
+      <li data-rise style="--i:0"><span class="fig fig--list"><img class="prop" src="story/prop-list.webp" width="720" height="740" alt="" loading="lazy" decoding="async"><img class="who" src="story/agents/reader-stand.webp" width="480" height="720" alt="" loading="lazy" decoding="async"></span><div><h3>Consult</h3><p>We tell you what AI should take first.</p></div></li>
+      <li data-rise style="--i:1"><span class="fig fig--cabinet"><img class="prop" src="story/prop-cabinet.webp" width="978" height="673" alt="" loading="lazy" decoding="async"><img class="who" src="story/agents/handler-stand.webp" width="480" height="720" alt="" loading="lazy" decoding="async"></span><div><h3>Build</h3><p>We build the system, and you own the code and the data.</p></div></li>
+      <li data-rise style="--i:2"><span class="fig fig--screen"><img class="prop" src="story/prop-screen.webp" width="858" height="721" alt="" loading="lazy" decoding="async"><img class="who host" src="story/agents/host-point.webp" width="480" height="720" alt="" loading="lazy" decoding="async"></span><div><h3>Teach</h3><p>Workshops for your team, in English or Mandarin.</p></div></li>
     </ul>
+    <div class="closing" data-rise>
     <div class="btnrow">
       <a class="btn" href="#book" data-cta="after_call">Book a 30-minute call</a>
       <a class="btn btn--ghost" href="https://wa.me/6591288687?text=Hi%20Ben%2C%20I'd%20like%20a%20workshop%20for%20my%20team.%20(via%20rightclickai.co)" data-cta="after_workshop">Book a workshop for my team</a>
     </div>
-    <p class="byline"><img src="story/agents/clerk.png" width="64" height="64" alt="" loading="lazy">Ben Liu, founder. Singapore.</p>
+    <p class="byline"><img src="story/ben.webp" width="56" height="56" alt="" loading="lazy">Ben Liu, founder. Singapore.</p>
+    </div>
   </div>
 </section>
 <section class="book" id="book" data-section="book" aria-labelledby="book-h">
   <div class="wrap book__grid">
-    <div class="book__copy">
-      <h2 id="book-h" tabindex="-1">Book a 30-minute call. It’s free.</h2>
+    <div class="book__copy" data-rise>
+      <h2 id="book-h" tabindex="-1">Book a <span class="nb">30-minute</span> call. <span class="c-key">It’s free.</span></h2>
       <p>See what AI would do in your business.</p>
+      <span class="fig fig--call" aria-hidden="true"><span class="clock"><img class="" src="story/prop-clock.webp" width="690" height="717" alt="" loading="lazy" decoding="async"><svg viewBox="-100 -100 200 200"><path class="clock__half" d="M0-47A47 47 0 0 1 0 47" pathLength="100"/><path class="clock__tick" d="M0-88V-78M0 78V88M-88 0H-78M78 0H88"/><path class="clock__hand" d="M0 10V-76"/><circle class="clock__pin" r="6"/></svg></span><img class="who" src="story/agents/listener-stand.webp" width="480" height="720" alt="" loading="lazy" decoding="async"></span>
     </div>
-    <div>
+    <div class="book__side" data-rise style="--i:1">
       <form id="book-form" class="form" method="dialog" novalidate>
           <div class="field"><label for="book-name">Your name</label><input class="field__input" id="book-name" name="name" type="text" autocomplete="name" required aria-describedby="book-name-err"><p class="field__err" id="book-name-err"></p></div>
           <div class="field"><label for="book-email">Work email</label><input class="field__input" id="book-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="you@company.com" required aria-describedby="book-email-err"><p class="field__err" id="book-email-err"></p></div>
@@ -169,6 +174,7 @@
 
 <footer class="foot">
   <div class="wrap foot__in">
+    <a class="mark foot__mark" href="#top" aria-label="RightClick:AI, back to top" translate="no"><img src="img/logo/mark.svg" width="32" height="32" alt=""><span>RightClick:AI</span></a>
     <nav class="foot__links" aria-label="Footer"><a href="case-studies">Case studies</a><a href="blog">Blog</a><a href="faq">FAQ</a></nav>
     <p>© 2026 RightClick:AI Pte Ltd · Singapore</p>
   </div>
