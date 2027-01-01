@@ -1318,9 +1318,9 @@ html.no-js .tl, html.no-gl .tl, html.no-guides .tl { grid-template-areas: "bar" 
 .foot__links { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .foot__legal {
   margin: 0;
-  font: 400 12px/1.4 var(--f-mono);
+  font: 400 14px/1.5 var(--f-mono);
   font-variant-numeric: tabular-nums;
-  color: var(--rc-ink-3);
+  color: var(--rc-ink-2);
 }
 .rail__label, .system__idx, .facts li, .mono-link { font-variant-numeric: tabular-nums; }
 
